@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+
+# Data (too large for GitHub)
+data/*.parquet
+data/*.parquet_cleaned
+
+# Database
+*.db
+*.sqlite3
+sql/taxi.db
+
+# OS
+.DS_Store
